@@ -220,3 +220,6 @@ __marimo__/
 # Env backups / local copies
 .env.*
 !.env.example
+
+# Editor settings (machine-specific)
+.vscode/
