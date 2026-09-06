@@ -78,8 +78,7 @@ The supervisor returns a `selected_agents` list; conditional edges skip any agen
 ├── Dockerfile                    # Container image definition
 ├── requirements.txt              # Python dependencies
 ├── static/                       # Static frontend assets
-├── templates/                    # HTML templates
-└── tools/                        # Legacy direct-API integrations (superseded by MCP)
+└── templates/                    # HTML templates
 ```
 
 ## Prerequisites
@@ -174,7 +173,6 @@ Because the graph is checkpointed to PostgreSQL against a `thread_id`, a plan wa
 
 - **Flight prices are not live.** AviationStack provides flight status and reference data, not fares; airfare figures in the output are model estimates and are labeled as approximate.
 - **Groq free tier caps requests at 8000 tokens per minute.** Accumulated state is truncated before it is interpolated into prompts to stay under that limit. Longer trips may still hit rate limits on the free tier.
-- **`tools/` is legacy.** Those direct-API modules were superseded by the MCP servers in `mcp_client.py` and are no longer imported.
 
 ## Contributing
 
